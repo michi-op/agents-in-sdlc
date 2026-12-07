@@ -74,7 +74,7 @@ Tailspin Toys에는 데이터베이스를 살펴보는 캔버스가 이미 포�
 1. 동일한 세션에서 `/create-canvas`를 입력한 다음 만들려는 캔버스를 설명합니다.
 
    ```plaintext
-   Create a Kanban triage canvas for this repo's open issues and save it under .github/extensions/. Highlight the three issues you'd prioritize and explain why, with the rest below. Include summaries and links.
+   이 리포지토리의 열린 이슈에 대한 Kanban triage 캔버스를 만들고 .github/extensions/ 아래에 저장합니다. 우선순위가 가장 높다고 판단한 이슈 세 개를 강조하고 그 이유를 설명하며 나머지 이슈는 아래에 정리합니다. 요약과 링크를 포함합니다.
 
    Give each card an "Add to current context" action that adds the issue details without starting work or changing the issue. Make it keyboard-accessible and open it so I can try it.
    ```

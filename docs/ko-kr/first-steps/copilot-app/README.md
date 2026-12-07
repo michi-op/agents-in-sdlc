@@ -1,5 +1,5 @@
 ---
-title: "GitHub Copilot app 둘러보기"
+title: "GitHub Copilot 앱 둘러보기"
 description: "Space Quiz를 만들고 출시하면서 GitHub Copilot app을 단계별로 살펴봅니다."
 slug: ko-kr/first-steps/copilot-app
 authors:

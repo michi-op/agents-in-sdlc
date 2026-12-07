@@ -126,7 +126,7 @@ Copilot이 Azure 리소스를 만들거나 에이전트 코드를 추가하기 �
 1. Copilot에 프로젝트 생성을 요청합니다. 리소스 생성을 승인하기 전에 선택한 구독, 지역, 할당량, 예상 비용을 확인합니다.
 
     ```text
-    Use the Microsoft Foundry Skill to create a public Foundry project for this project. Use the resource group rg-tailspin-toys and project name tailspin-toys.
+    Microsoft Foundry Skill을 사용하여 이 프로젝트용 공개 Foundry 프로젝트를 만듭니다. 리소스 그룹 rg-tailspin-toys와 프로젝트 이름 tailspin-toys를 사용합니다.
     ```
 
     ![공개 Foundry 프로젝트 생성하기](../../../../_images/cli-8-create-foundry-project.png)
@@ -134,7 +134,7 @@ Copilot이 Azure 리소스를 만들거나 에이전트 코드를 추가하기 �
 2. 프로젝트가 준비되면 Copilot에 모델 추천을 요청합니다.
 
     ```text
-    Use the Microsoft Foundry Skill to recommend two or three current chat models available in the tailspin-toys project for the Backer Concierge acceptance criteria in the issue titled "Add a Backer Concierge assistant for catalog questions". Prioritize low latency, instruction following, grounding fidelity, available quota, and models that aren't approaching retirement. There is no complex math or multi-step planning. Explain the tradeoffs and wait for me to choose a model from the recommended options.
+    이슈 "Add a Backer Concierge assistant for catalog questions"의 Backer Concierge 수락 기준에 맞는 최신 채팅 모델 두세 개를 tailspin-toys 프로젝트에서 Microsoft Foundry Skill로 추천합니다. 지연 시간이 짧고 지침을 잘 따르며 근거 충실도가 높고 할당량을 사용할 수 있고 곧 사용 종료되지 않는 모델을 우선합니다. 복잡한 수학 계산이나 다단계 계획은 필요 없습니다. 장단점을 설명하고 추천 옵션 중 제가 모델을 선택할 때까지 기다립니다.
     ```
 
     Copilot이 추천 옵션 중에서 모델을 선택하도록 요청할 수 있습니다.
@@ -195,7 +195,7 @@ Copilot이 Azure 리소스를 만들거나 에이전트 코드를 추가하기 �
 4. Copilot CLI로 돌아가 다음을 입력합니다.
 
     ```text
-    Use the Microsoft Foundry Skill to test my deployed model directly in the tailspin-toys project without creating an agent. Ground it with content from @db/catalog.json and ask: "I love puzzle games about tracking down bugs. What should I back, and how much funding has it raised?" Show me the response and useful metadata like tokens used and response time (only if you can obtain it). Do not change files or create resources.
+    에이전트를 만들지 않고 Microsoft Foundry Skill을 사용하여 tailspin-toys 프로젝트의 배포된 모델을 직접 테스트합니다. @db/catalog.json의 내용으로 근거를 제공하고 다음을 요청합니다. "I love puzzle games about tracking down bugs. What should I back, and how much funding has it raised?" 응답과 토큰 수, 응답 시간과 같은 유용한 메타데이터를 보여 줍니다(확인 가능한 경우에 한함). 파일을 변경하거나 리소스를 만들지 않습니다.
     ```
 
     ![실제 카탈로그 게임을 추천하고 모금 데이터가 없다고 안내하는 Foundry 모델 응답](../../../../_images/cli-8-foundry-agent-response.png)
